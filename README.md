@@ -5,6 +5,8 @@ The end-to-end encryption of synced chats is in [`src/public/js/chat-sync.js`](s
 encrypted in the browser (AES-256-GCM, keys unlocked by your passkey or recovery code) before anything reaches our servers.
 
 ## Check it
+- [extension/](extension/) is the Datagram Code Verify browser extension, which does these checks for you on every visit
+  (it reads [fingerprints.json](fingerprints.json): the last 10 releases, with SHA-256 and SRI per file).
 - [FINGERPRINTS.txt](FINGERPRINTS.txt) lists the SHA-256 of every file. Each release is tagged `code-<release>`, where
   <release> is the first 8 characters of `shasum -a 256 FINGERPRINTS.txt`; AI Chat shows it at the bottom of the chat list.
 - Live fingerprints: https://datagram.net/chat/verify

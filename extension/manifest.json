@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Datagram Code Verify",
+  "short_name": "Code Verify",
+  "version": "1.0.0",
+  "description": "Checks that the code AI Chat runs on datagram.net matches the code Datagram publishes on GitHub.",
+  "homepage_url": "https://datagram.net/chat/verify",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": { "default_title": "Datagram Code Verify", "default_popup": "popup.html", "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" } },
+  "background": { "service_worker": "background.js", "scripts": ["check.js", "background.js"] },
+  "content_scripts": [{ "matches": ["https://datagram.net/chat", "https://datagram.net/chat?*", "https://datagram.net/chat/", "https://datagram.net/chat/?*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "permissions": ["webRequest", "storage"],
+  "host_permissions": ["https://datagram.net/*", "https://raw.githubusercontent.com/datagram-silicon/chat-encryption/*"],
+  "browser_specific_settings": { "gecko": { "id": "code-verify@datagram.net", "strict_min_version": "128.0", "data_collection_permissions": { "required": ["none"] } } }
+}
