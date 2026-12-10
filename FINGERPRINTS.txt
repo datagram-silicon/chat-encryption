@@ -6,4 +6,4 @@ e388fae0a80bc692b368b9c704d06f1bf7a0e19cb63490378fa013d9c4cc1d73  /public/js/cha
 78c78508a024ae890813e1bdea004e19ca4c4f149bf3ba4c38667d8cdab7db8b  /public/js/site.js
 0415a9070159453b898b17129e408736c541582adbe764435bfe3d744018bae9  /public/js/track.js
 0a0fbf5ea62f007e7ede02d6f75b4eb142ee8acb310cd957ed566af3304c0bcc  /public/vendor/marked.min.js
-cd37898f9782adf54820c413191b5691803f0f137c799d6edcfd38523b4c2c31  /public/vendor/purify.min.js
+a13be6d8a4a810f42894a3112b219d642e403146100afee22d923a0ae9476d64  /public/vendor/purify.min.js

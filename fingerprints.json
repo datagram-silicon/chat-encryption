@@ -2,6 +2,57 @@
  "repository": "https://github.com/datagram-silicon/chat-encryption",
  "releases": [
   {
+   "release": "dcf280ee",
+   "date": "2026-12-10",
+   "files": [
+    {
+     "url": "/public/js/chat-sync.js",
+     "sha256": "36555089f68da47a4f0aba6b1a9045666098b17ff9d1bdb1c6ae158d52fe4258",
+     "sri": "sha384-6pGZirS7YWK5SJyY6Xcjf0U7Akhl0ghrrGpuAzxMhnRAAd6MVULiHXphzaIy3Jtb"
+    },
+    {
+     "url": "/public/js/ai-chat.js",
+     "sha256": "59f5bb4c541a0187bf22339471556f12b62e9179a7e556af6dc8fefd3f9c56c9",
+     "sri": "sha384-0lqDuPrgz7ULq7k8gTmk2iEQH7vAFF0u7X8Q+mz0yz0KK5kLJ2xDae03JfITx2EW"
+    },
+    {
+     "url": "/public/js/chat-app.js",
+     "sha256": "0210bb38bcb7c058488b57905ca07be210f7ee9ac2b6bcf394939d5414b871c0",
+     "sri": "sha384-IcaLYsETz/xnX4u8i+c/KxiBbnvtnvEx/xhbc5GK+PcjmaZc5Dhy6QnDROUlrc0b"
+    },
+    {
+     "url": "/public/js/chat-voice.js",
+     "sha256": "e388fae0a80bc692b368b9c704d06f1bf7a0e19cb63490378fa013d9c4cc1d73",
+     "sri": "sha384-LCZixOWe8t6EXCQON9l5Flo05mMdezY0jxSizBWADXC/nQL6dbDZGd27G3ESOFeV"
+    },
+    {
+     "url": "/chat/sw.js",
+     "sha256": "89b4ab62ee8fcf38edd5d0f5fb526bee98a93148c7334320eae54b1f910e3747",
+     "sri": "sha384-y67VPXJcDS4FWaYOGujLmryg61Ch4664YKZ6WEdUphr61n5iZkjDScCvI5k4KTjE"
+    },
+    {
+     "url": "/public/js/site.js",
+     "sha256": "78c78508a024ae890813e1bdea004e19ca4c4f149bf3ba4c38667d8cdab7db8b",
+     "sri": "sha384-IgukoXKg85mpJeWHvzbJO4MnK8o1IemujuaGpnjkGVICBgqvQmFzD53WR5GRtcu6"
+    },
+    {
+     "url": "/public/js/track.js",
+     "sha256": "0415a9070159453b898b17129e408736c541582adbe764435bfe3d744018bae9",
+     "sri": "sha384-xKzDRl8SS7V9KPrea//uvIGjsmB1S2nobY6zKncFm9MbJa1y2WHnzQq4jEr1ouka"
+    },
+    {
+     "url": "/public/vendor/marked.min.js",
+     "sha256": "0a0fbf5ea62f007e7ede02d6f75b4eb142ee8acb310cd957ed566af3304c0bcc",
+     "sri": "sha384-lqPzN0kmFw9t2syAMwVPM4VbAyqsz/lPyYWbb2Xt6nSPM0WPNrpSWCUBgdcAdgnC"
+    },
+    {
+     "url": "/public/vendor/purify.min.js",
+     "sha256": "a13be6d8a4a810f42894a3112b219d642e403146100afee22d923a0ae9476d64",
+     "sri": "sha384-0wW2WsM7JTc/TTsxe+kNSzU+dvZH64ADzDeTAofsegjyZ0zHFqR13c2PNlRYidAV"
+    }
+   ]
+  },
+  {
    "release": "de50672f",
    "date": "2026-12-10",
    "files": [
