@@ -1,0 +1,10 @@
+# SHA-256 of each file as served by https://datagram.net (site release 2e4cbc4d, 2026-12-10)
+36555089f68da47a4f0aba6b1a9045666098b17ff9d1bdb1c6ae158d52fe4258  /public/js/chat-sync.js
+59f5bb4c541a0187bf22339471556f12b62e9179a7e556af6dc8fefd3f9c56c9  /public/js/ai-chat.js
+0210bb38bcb7c058488b57905ca07be210f7ee9ac2b6bcf394939d5414b871c0  /public/js/chat-app.js
+e388fae0a80bc692b368b9c704d06f1bf7a0e19cb63490378fa013d9c4cc1d73  /public/js/chat-voice.js
+89b4ab62ee8fcf38edd5d0f5fb526bee98a93148c7334320eae54b1f910e3747  /chat/sw.js
+78c78508a024ae890813e1bdea004e19ca4c4f149bf3ba4c38667d8cdab7db8b  /public/js/site.js
+0415a9070159453b898b17129e408736c541582adbe764435bfe3d744018bae9  /public/js/track.js
+0a0fbf5ea62f007e7ede02d6f75b4eb142ee8acb310cd957ed566af3304c0bcc  /public/vendor/marked.min.js
+cd37898f9782adf54820c413191b5691803f0f137c799d6edcfd38523b4c2c31  /public/vendor/purify.min.js
