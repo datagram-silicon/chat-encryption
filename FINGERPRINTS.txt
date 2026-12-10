@@ -1,4 +1,3 @@
-# SHA-256 of each file as served by https://datagram.net (site release 2e4cbc4d, 2026-12-10)
 36555089f68da47a4f0aba6b1a9045666098b17ff9d1bdb1c6ae158d52fe4258  /public/js/chat-sync.js
 59f5bb4c541a0187bf22339471556f12b62e9179a7e556af6dc8fefd3f9c56c9  /public/js/ai-chat.js
 0210bb38bcb7c058488b57905ca07be210f7ee9ac2b6bcf394939d5414b871c0  /public/js/chat-app.js
